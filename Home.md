@@ -1,6 +1,6 @@
 # Co sa spracuva?
 Rozvrhy ktore sa daju najst na linku http://www.pdf.umb.sk/~jsedliak/Public/
-Pre konkretny rozvrh na tomto obrazku je link http://www.pdf.umb.sk/~jsedliak/Public/rozvrh_tr2726.htm (Platny asi tak do 02/2016)
+<br />Pre konkretny rozvrh na tomto obrazku je link http://www.pdf.umb.sk/~jsedliak/Public/rozvrh_tr2726.htm (Platny asi tak do 02/2016)
 ![](http://i.imgur.com/pyolAPX.png)
 
 # Ako sa to spracuva?
